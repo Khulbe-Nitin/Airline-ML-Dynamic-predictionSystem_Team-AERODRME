@@ -110,8 +110,6 @@ XGBoost (Extreme Gradient Boosting) is an ensemble learning algorithm based on d
 
 It builds multiple trees sequentially, with each new tree attempting to correct errors made by previous trees.
 
-It is suitable for this project because it can capture nonlinear relationships between flight characteristics and ticket prices.
-
 ### Model Training Pipeline
 
 1. Load the historical airline dataset.
